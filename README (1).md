@@ -1,12 +1,11 @@
-<!-- Optional: replace with your own banner (1584x396 works well, made in Canva) -->
-<!-- <img width="1584" height="396" alt="Banner" src="YOUR_BANNER_URL" /> -->
+<img width="1584" height="396" alt="Rahul S" src="banner.svg" />
 
 # Hi there! 👋
 
-I'm **Rahul**, a computer science student at **Ramaiah College** in Bangalore, India.  
-I build **web applications with Django and Python** that solve practical, real-world problems, and I'm growing my skills across **cloud/DevOps** and **data analytics**.
+I'm **Rahul**, a **BCA** student in Bangalore, India.  
+I build **web applications with Django and Python** that solve practical, real-world problems, and I also have skills on **cloud/DevOps** and **data analytics**.
 
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&color=blue)
+![Profile Views](https://komarev.com/ghpvc/?username=rahul-S86&color=blue)
 
 ---
 
@@ -16,9 +15,11 @@ I build **web applications with Django and Python** that solve practical, real-w
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+
 
 **Core Skills:**  
-Web Development · Backend Development · Data Analytics · DBMS · OOPS · Data Structures & Algorithms
+Web Development · Cloud & DevOps · Data Analytics · DBMS · OOPS · Data Structures & Algorithms
 
 ---
 
@@ -77,10 +78,7 @@ A Django-based system for managing **daily wage workers**, built from scratch.
 
 ## 🤝 Let's Connect:
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR_LINKEDIN/)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL@gmail.com)
-
-<!-- Optional extras:
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/YOUR_USERNAME/)
-[![Twitter/X](https://img.shields.io/badge/Twitter/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/YOUR_HANDLE)
--->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rahul-srini861/)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rahulsrini9845@gmail.com)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Rahuls86/)
+[![Twitter/X](https://img.shields.io/badge/Twitter/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/RahulS861)
